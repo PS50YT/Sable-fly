@@ -11,3 +11,9 @@ Sable mod upstream
 Sable is an incredibly intrusive mod. It makes extensive use of mixins, and is prone to extensive compatibility issues
 with other mods.
 
+### Attribution to the original developer 
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/sable">https://www.curseforge.com/minecraft/mc-mods/sable</a>
+
+This project is not affiliated with original Sable developer. For now I have no permission 
+
