@@ -1,0 +1,250 @@
+{
+  "mappings": {
+    "dev/eriksonn/aeronautics/fabric/mixin/burner_flame/GameRendererMixin": {
+      "Lnet/minecraft/client/renderer/LevelRenderer;renderLevel(Lcom/mojang/blaze3d/resource/GraphicsResourceAllocator;Lnet/minecraft/client/DeltaTracker;ZLnet/minecraft/client/Camera;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_9922;Lnet/minecraft/class_9779;ZLnet/minecraft/class_4184;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V",
+      "renderLevel": "Lnet/minecraft/class_757;method_3188(Lnet/minecraft/class_9779;)V"
+    },
+    "dev/eriksonn/aeronautics/fabric/mixin/levitite/CameraMixin": {
+      "getFluidInCamera": "Lnet/minecraft/class_4184;method_19334()Lnet/minecraft/class_5636;"
+    },
+    "dev/eriksonn/aeronautics/fabric/mixin/levitite/FogRendererMixin": {
+      "computeFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+    },
+    "dev/eriksonn/aeronautics/fabric/mixin/levitite/WaterFogEnvironmentMixin": {
+      "setupFog": "Lnet/minecraft/class_11403;method_42591(Lnet/minecraft/class_7285;Lnet/minecraft/class_4184;Lnet/minecraft/class_638;FLnet/minecraft/class_9779;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/balloon/LevelChunkMixin": {
+      "Lnet/minecraft/world/level/chunk/LevelChunkSection;setBlockState(IIILnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/class_2826;method_16675(IIILnet/minecraft/class_2680;)Lnet/minecraft/class_2680;",
+      "setBlockState": "Lnet/minecraft/class_2818;method_12010(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;I)Lnet/minecraft/class_2680;"
+    },
+    "dev/eriksonn/aeronautics/mixin/balloon/SimAssemblyHelperMixin": {
+      "disassembleSubLevel": "Ldev/simulated_team/simulated/util/SimAssemblyHelper;disassembleSubLevel(Lnet/minecraft/class_1937;Ldev/ryanhcode/sable/sublevel/SubLevel;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;Lnet/minecraft/class_2470;Z)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/balloon/SubLevelAssemblyHelperMixin": {
+      "moveOtherStuff": "Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper;moveOtherStuff(Lnet/minecraft/class_3218;Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper$AssemblyTransform;Ljava/lang/Iterable;Ldev/ryanhcode/sable/companion/math/BoundingBox3ic;)V",
+      "needsBitSet": "Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper;needsBitSet(Lnet/minecraft/class_3218;Ldev/ryanhcode/sable/companion/math/BoundingBox3ic;Ljava/util/List;)Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/AllHandleMixin": {
+      "Lnet/minecraft/core/BlockPos;closerThan(Lnet/minecraft/core/Vec3i;D)Z": "Lnet/minecraft/class_2338;method_19771(Lnet/minecraft/class_2382;D)Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/BeltMovementHandlerMixin": {
+      "Lnet/minecraft/world/entity/Entity;getX()D": "Lnet/minecraft/class_1297;method_23317()D",
+      "Lnet/minecraft/world/entity/Entity;getZ()D": "Lnet/minecraft/class_1297;method_23321()D",
+      "Lnet/minecraft/world/entity/Entity;move(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/ChuteBlockEntityMixin": {
+      "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/CrushingWheelControllerBlockEntityMixin": {
+      "Lnet/minecraft/world/level/Level;getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_8333(Lnet/minecraft/class_1297;Lnet/minecraft/class_238;Ljava/util/function/Predicate;)Ljava/util/List;"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/DeployerHandlerMixin": {
+      "Lnet/minecraft/server/level/ServerLevel;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_3218;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/EjectorBlockEntityMixin": {
+      "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/LocalPlayerBeltMixin": {
+      "tick": "Lnet/minecraft/class_746;method_5773()V"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/NozzleBlockEntityMixin": {
+      "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/StockKeeperCategoryMenuMixin": {
+      "stillValid(Lnet/minecraft/world/entity/player/Player;)Z": "Lcom/zurrtum/create/content/logistics/stockTicker/StockKeeperCategoryMenu;method_7597(Lnet/minecraft/class_1657;)Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/create_sublevel/ValueBoxMixin": {
+      "Lcom/mojang/blaze3d/vertex/PoseStack;translate(DDD)V": "Lnet/minecraft/class_4587;method_22904(DDD)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/custom_situational_music/MinecraftMixin": {
+      "Lnet/minecraft/world/attribute/BackgroundMusic;select(ZZ)Ljava/util/Optional;": "Lnet/minecraft/class_12194;method_75640(ZZ)Ljava/util/Optional;",
+      "getSituationalMusic": "Lnet/minecraft/class_310;method_1544()Lnet/minecraft/class_5195;"
+    },
+    "dev/eriksonn/aeronautics/mixin/custom_situational_music/MusicManagerAccessor": {
+      "currentMusic": "field_5574:Lnet/minecraft/class_1113;",
+      "nextSongDelay": "field_5572:I"
+    },
+    "dev/eriksonn/aeronautics/mixin/flywheel_block_entity/FlywheelBlockEntityMixin": {
+      "read": "Lcom/zurrtum/create/content/kinetics/flywheel/FlywheelBlockEntity;read(Lnet/minecraft/class_11368;Z)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/item_converter/ItemEntityMixin": {
+      "tick": "Lnet/minecraft/class_1542;method_5773()V"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/BlockMixin": {
+      "Lnet/minecraft/world/phys/shapes/Shapes;joinIsNotEmpty(Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/BooleanOp;)Z": "Lnet/minecraft/class_259;method_1074(Lnet/minecraft/class_265;Lnet/minecraft/class_265;Lnet/minecraft/class_247;)Z",
+      "shouldRenderFace": "Lnet/minecraft/class_2248;method_9607(Lnet/minecraft/class_2680;Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;)Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/EntityMixin": {
+      "isEyeInFluid": "Lnet/minecraft/class_1297;method_5777(Lnet/minecraft/class_6862;)Z",
+      "updateInWaterStateAndDoFluidPushing": "Lnet/minecraft/class_1297;method_5876()Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/ItemEntityMixin": {
+      "Lnet/minecraft/world/entity/item/ItemEntity;move(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1542;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V",
+      "getDefaultGravity": "Lnet/minecraft/class_1542;method_7490()D",
+      "tick": "Lnet/minecraft/class_1542;method_5773()V"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/LivingEntityMixin": {
+      "travel": "Lnet/minecraft/class_1309;method_6091(Lnet/minecraft/class_243;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/PonderUIMixin": {
+      "renderScene": "Lcom/zurrtum/create/client/ponder/foundation/ui/PonderUI;renderScene(Lnet/minecraft/class_332;ILnet/minecraft/class_1041;IFF)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/TerrainParticleMixin": {
+      "<init>(Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/class_727;<init>(Lnet/minecraft/class_638;DDDDDDLnet/minecraft/class_2680;Lnet/minecraft/class_2338;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/levitite/WaterWheelBlockEntityMixin": {
+      "getFlowVectorAtPosition": "Lcom/zurrtum/create/content/kinetics/waterwheel/WaterWheelBlockEntity;getFlowVectorAtPosition(Lnet/minecraft/class_2338;)Lnet/minecraft/class_243;"
+    },
+    "dev/eriksonn/aeronautics/mixin/ponder/WorldSectionElementImplAccessor": {
+      "centerOfRotation": "centerOfRotation:Lnet/minecraft/class_243;"
+    },
+    "dev/eriksonn/aeronautics/mixin/potato_cannon_projectiles/PotatoProjectileEntityMixin": {
+      "Lnet/minecraft/world/entity/Entity;hurtServer(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/class_1297;method_64397(Lnet/minecraft/class_3218;Lnet/minecraft/class_1282;F)Z",
+      "onHitEntity": "Lcom/zurrtum/create/content/equipment/potatoCannon/PotatoProjectileEntity;method_7454(Lnet/minecraft/class_3966;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/propeller_bearing/BearingContraptionMixin": {
+      "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;expandBoundsAroundAxis(Lnet/minecraft/core/Direction$Axis;)V": "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;expandBoundsAroundAxis(Lnet/minecraft/class_2350$class_2351;)V",
+      "assemble": "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;assemble(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Z"
+    },
+    "dev/eriksonn/aeronautics/mixin/propeller_collision/ContraptionColliderMixin": {
+      "Lcom/zurrtum/create/content/contraptions/ContraptionCollider;collide(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/Vec3;": "Lcom/zurrtum/create/content/contraptions/ContraptionCollider;collide(Lnet/minecraft/class_243;Lnet/minecraft/class_1297;)Lnet/minecraft/class_243;",
+      "Lnet/minecraft/world/entity/Entity;getDeltaMovement()Lnet/minecraft/world/phys/Vec3;": "Lnet/minecraft/class_1297;method_18798()Lnet/minecraft/class_243;",
+      "Lnet/minecraft/world/entity/Entity;isAlive()Z": "Lnet/minecraft/class_1297;method_5805()Z",
+      "Lnet/minecraft/world/entity/Entity;setDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1297;method_18799(Lnet/minecraft/class_243;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/sable_hooks/SableCommonEventsMixin": {
+      "handleBlockChange": "Ldev/ryanhcode/sable/SableCommonEvents;handleBlockChange(Lnet/minecraft/class_3218;Lnet/minecraft/class_2818;IIILnet/minecraft/class_2680;Lnet/minecraft/class_2680;)V"
+    },
+    "dev/eriksonn/aeronautics/mixin/shears_break_envelopes/ShearsItemMixin": {
+      "createToolProperties": "Lnet/minecraft/class_1820;method_58416()Lnet/minecraft/class_9424;"
+    },
+    "dev/eriksonn/aeronautics/mixin/steam_vent/BoilerDataMixin": {
+      "Lnet/minecraft/world/level/block/state/BlockState;is(Lnet/minecraft/world/level/block/Block;)Z": "Lnet/minecraft/class_2680;method_27852(Lnet/minecraft/class_2248;)Z"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "dev/eriksonn/aeronautics/fabric/mixin/burner_flame/GameRendererMixin": {
+        "Lnet/minecraft/client/renderer/LevelRenderer;renderLevel(Lcom/mojang/blaze3d/resource/GraphicsResourceAllocator;Lnet/minecraft/client/DeltaTracker;ZLnet/minecraft/client/Camera;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_9922;Lnet/minecraft/class_9779;ZLnet/minecraft/class_4184;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V",
+        "renderLevel": "Lnet/minecraft/class_757;method_3188(Lnet/minecraft/class_9779;)V"
+      },
+      "dev/eriksonn/aeronautics/fabric/mixin/levitite/CameraMixin": {
+        "getFluidInCamera": "Lnet/minecraft/class_4184;method_19334()Lnet/minecraft/class_5636;"
+      },
+      "dev/eriksonn/aeronautics/fabric/mixin/levitite/FogRendererMixin": {
+        "computeFogColor": "Lnet/minecraft/class_758;method_62185(Lnet/minecraft/class_4184;FLnet/minecraft/class_638;IF)Lorg/joml/Vector4f;"
+      },
+      "dev/eriksonn/aeronautics/fabric/mixin/levitite/WaterFogEnvironmentMixin": {
+        "setupFog": "Lnet/minecraft/class_11403;method_42591(Lnet/minecraft/class_7285;Lnet/minecraft/class_4184;Lnet/minecraft/class_638;FLnet/minecraft/class_9779;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/balloon/LevelChunkMixin": {
+        "Lnet/minecraft/world/level/chunk/LevelChunkSection;setBlockState(IIILnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/world/level/block/state/BlockState;": "Lnet/minecraft/class_2826;method_16675(IIILnet/minecraft/class_2680;)Lnet/minecraft/class_2680;",
+        "setBlockState": "Lnet/minecraft/class_2818;method_12010(Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;I)Lnet/minecraft/class_2680;"
+      },
+      "dev/eriksonn/aeronautics/mixin/balloon/SimAssemblyHelperMixin": {
+        "disassembleSubLevel": "Ldev/simulated_team/simulated/util/SimAssemblyHelper;disassembleSubLevel(Lnet/minecraft/class_1937;Ldev/ryanhcode/sable/sublevel/SubLevel;Lnet/minecraft/class_2338;Lnet/minecraft/class_2338;Lnet/minecraft/class_2470;Z)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/balloon/SubLevelAssemblyHelperMixin": {
+        "moveOtherStuff": "Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper;moveOtherStuff(Lnet/minecraft/class_3218;Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper$AssemblyTransform;Ljava/lang/Iterable;Ldev/ryanhcode/sable/companion/math/BoundingBox3ic;)V",
+        "needsBitSet": "Ldev/ryanhcode/sable/api/SubLevelAssemblyHelper;needsBitSet(Lnet/minecraft/class_3218;Ldev/ryanhcode/sable/companion/math/BoundingBox3ic;Ljava/util/List;)Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/AllHandleMixin": {
+        "Lnet/minecraft/core/BlockPos;closerThan(Lnet/minecraft/core/Vec3i;D)Z": "Lnet/minecraft/class_2338;method_19771(Lnet/minecraft/class_2382;D)Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/BeltMovementHandlerMixin": {
+        "Lnet/minecraft/world/entity/Entity;getX()D": "Lnet/minecraft/class_1297;method_23317()D",
+        "Lnet/minecraft/world/entity/Entity;getZ()D": "Lnet/minecraft/class_1297;method_23321()D",
+        "Lnet/minecraft/world/entity/Entity;move(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/ChuteBlockEntityMixin": {
+        "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/CrushingWheelControllerBlockEntityMixin": {
+        "Lnet/minecraft/world/level/Level;getEntities(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/phys/AABB;Ljava/util/function/Predicate;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_8333(Lnet/minecraft/class_1297;Lnet/minecraft/class_238;Ljava/util/function/Predicate;)Ljava/util/List;"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/DeployerHandlerMixin": {
+        "Lnet/minecraft/server/level/ServerLevel;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_3218;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/EjectorBlockEntityMixin": {
+        "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/LocalPlayerBeltMixin": {
+        "tick": "Lnet/minecraft/class_746;method_5773()V"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/NozzleBlockEntityMixin": {
+        "Lnet/minecraft/world/level/Level;getEntitiesOfClass(Ljava/lang/Class;Lnet/minecraft/world/phys/AABB;)Ljava/util/List;": "Lnet/minecraft/class_1937;method_18467(Ljava/lang/Class;Lnet/minecraft/class_238;)Ljava/util/List;"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/StockKeeperCategoryMenuMixin": {
+        "stillValid(Lnet/minecraft/world/entity/player/Player;)Z": "Lcom/zurrtum/create/content/logistics/stockTicker/StockKeeperCategoryMenu;method_7597(Lnet/minecraft/class_1657;)Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/create_sublevel/ValueBoxMixin": {
+        "Lcom/mojang/blaze3d/vertex/PoseStack;translate(DDD)V": "Lnet/minecraft/class_4587;method_22904(DDD)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/custom_situational_music/MinecraftMixin": {
+        "Lnet/minecraft/world/attribute/BackgroundMusic;select(ZZ)Ljava/util/Optional;": "Lnet/minecraft/class_12194;method_75640(ZZ)Ljava/util/Optional;",
+        "getSituationalMusic": "Lnet/minecraft/class_310;method_1544()Lnet/minecraft/class_5195;"
+      },
+      "dev/eriksonn/aeronautics/mixin/custom_situational_music/MusicManagerAccessor": {
+        "currentMusic": "field_5574:Lnet/minecraft/class_1113;",
+        "nextSongDelay": "field_5572:I"
+      },
+      "dev/eriksonn/aeronautics/mixin/flywheel_block_entity/FlywheelBlockEntityMixin": {
+        "read": "Lcom/zurrtum/create/content/kinetics/flywheel/FlywheelBlockEntity;read(Lnet/minecraft/class_11368;Z)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/item_converter/ItemEntityMixin": {
+        "tick": "Lnet/minecraft/class_1542;method_5773()V"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/BlockMixin": {
+        "Lnet/minecraft/world/phys/shapes/Shapes;joinIsNotEmpty(Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/BooleanOp;)Z": "Lnet/minecraft/class_259;method_1074(Lnet/minecraft/class_265;Lnet/minecraft/class_265;Lnet/minecraft/class_247;)Z",
+        "shouldRenderFace": "Lnet/minecraft/class_2248;method_9607(Lnet/minecraft/class_2680;Lnet/minecraft/class_2680;Lnet/minecraft/class_2350;)Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/EntityMixin": {
+        "isEyeInFluid": "Lnet/minecraft/class_1297;method_5777(Lnet/minecraft/class_6862;)Z",
+        "updateInWaterStateAndDoFluidPushing": "Lnet/minecraft/class_1297;method_5876()Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/ItemEntityMixin": {
+        "Lnet/minecraft/world/entity/item/ItemEntity;move(Lnet/minecraft/world/entity/MoverType;Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1542;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V",
+        "getDefaultGravity": "Lnet/minecraft/class_1542;method_7490()D",
+        "tick": "Lnet/minecraft/class_1542;method_5773()V"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/LivingEntityMixin": {
+        "travel": "Lnet/minecraft/class_1309;method_6091(Lnet/minecraft/class_243;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/PonderUIMixin": {
+        "renderScene": "Lcom/zurrtum/create/client/ponder/foundation/ui/PonderUI;renderScene(Lnet/minecraft/class_332;ILnet/minecraft/class_1041;IFF)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/TerrainParticleMixin": {
+        "<init>(Lnet/minecraft/client/multiplayer/ClientLevel;DDDDDDLnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)V": "Lnet/minecraft/class_727;<init>(Lnet/minecraft/class_638;DDDDDDLnet/minecraft/class_2680;Lnet/minecraft/class_2338;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/levitite/WaterWheelBlockEntityMixin": {
+        "getFlowVectorAtPosition": "Lcom/zurrtum/create/content/kinetics/waterwheel/WaterWheelBlockEntity;getFlowVectorAtPosition(Lnet/minecraft/class_2338;)Lnet/minecraft/class_243;"
+      },
+      "dev/eriksonn/aeronautics/mixin/ponder/WorldSectionElementImplAccessor": {
+        "centerOfRotation": "centerOfRotation:Lnet/minecraft/class_243;"
+      },
+      "dev/eriksonn/aeronautics/mixin/potato_cannon_projectiles/PotatoProjectileEntityMixin": {
+        "Lnet/minecraft/world/entity/Entity;hurtServer(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/world/damagesource/DamageSource;F)Z": "Lnet/minecraft/class_1297;method_64397(Lnet/minecraft/class_3218;Lnet/minecraft/class_1282;F)Z",
+        "onHitEntity": "Lcom/zurrtum/create/content/equipment/potatoCannon/PotatoProjectileEntity;method_7454(Lnet/minecraft/class_3966;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/propeller_bearing/BearingContraptionMixin": {
+        "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;expandBoundsAroundAxis(Lnet/minecraft/core/Direction$Axis;)V": "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;expandBoundsAroundAxis(Lnet/minecraft/class_2350$class_2351;)V",
+        "assemble": "Lcom/zurrtum/create/content/contraptions/bearing/BearingContraption;assemble(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;)Z"
+      },
+      "dev/eriksonn/aeronautics/mixin/propeller_collision/ContraptionColliderMixin": {
+        "Lcom/zurrtum/create/content/contraptions/ContraptionCollider;collide(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/Vec3;": "Lcom/zurrtum/create/content/contraptions/ContraptionCollider;collide(Lnet/minecraft/class_243;Lnet/minecraft/class_1297;)Lnet/minecraft/class_243;",
+        "Lnet/minecraft/world/entity/Entity;getDeltaMovement()Lnet/minecraft/world/phys/Vec3;": "Lnet/minecraft/class_1297;method_18798()Lnet/minecraft/class_243;",
+        "Lnet/minecraft/world/entity/Entity;isAlive()Z": "Lnet/minecraft/class_1297;method_5805()Z",
+        "Lnet/minecraft/world/entity/Entity;setDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V": "Lnet/minecraft/class_1297;method_18799(Lnet/minecraft/class_243;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/sable_hooks/SableCommonEventsMixin": {
+        "handleBlockChange": "Ldev/ryanhcode/sable/SableCommonEvents;handleBlockChange(Lnet/minecraft/class_3218;Lnet/minecraft/class_2818;IIILnet/minecraft/class_2680;Lnet/minecraft/class_2680;)V"
+      },
+      "dev/eriksonn/aeronautics/mixin/shears_break_envelopes/ShearsItemMixin": {
+        "createToolProperties": "Lnet/minecraft/class_1820;method_58416()Lnet/minecraft/class_9424;"
+      },
+      "dev/eriksonn/aeronautics/mixin/steam_vent/BoilerDataMixin": {
+        "Lnet/minecraft/world/level/block/state/BlockState;is(Lnet/minecraft/world/level/block/Block;)Z": "Lnet/minecraft/class_2680;method_27852(Lnet/minecraft/class_2248;)Z"
+      }
+    }
+  }
+}

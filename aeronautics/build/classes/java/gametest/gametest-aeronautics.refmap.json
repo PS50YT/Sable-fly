@@ -1,0 +1,26 @@
+{
+  "mappings": {
+    "dev/eriksonn/aeronautics/gametest/mixin/GameRendererAccessor": {
+      "getFov": "method_3196(Lnet/minecraft/class_4184;FZ)F"
+    },
+    "dev/eriksonn/aeronautics/gametest/mixin/GameTestBatchFactoryMixin": {
+      "method_66926": "Lnet/minecraft/class_9113;method_66926(Ljava/util/Map$Entry;)Ljava/util/stream/Stream;"
+    },
+    "dev/eriksonn/aeronautics/gametest/mixin/LevelRendererAccessor": {
+      "levelRenderState": "field_61737:Lnet/minecraft/class_11658;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "dev/eriksonn/aeronautics/gametest/mixin/GameRendererAccessor": {
+        "getFov": "method_3196(Lnet/minecraft/class_4184;FZ)F"
+      },
+      "dev/eriksonn/aeronautics/gametest/mixin/GameTestBatchFactoryMixin": {
+        "method_66926": "Lnet/minecraft/class_9113;method_66926(Ljava/util/Map$Entry;)Ljava/util/stream/Stream;"
+      },
+      "dev/eriksonn/aeronautics/gametest/mixin/LevelRendererAccessor": {
+        "levelRenderState": "field_61737:Lnet/minecraft/class_11658;"
+      }
+    }
+  }
+}

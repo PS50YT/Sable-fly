@@ -1,0 +1,11 @@
+v1	named	intermediary
+FIELD	dev/eriksonn/aeronautics/fabric/mixin/burner_flame/GameRendererMixin	Lnet/minecraft/client/Minecraft;	minecraft	field_4015
+FIELD	dev/eriksonn/aeronautics/fabric/mixin/levitite/CameraMixin	Lnet/minecraft/world/phys/Vec3;	position	field_18712
+FIELD	dev/eriksonn/aeronautics/fabric/mixin/levitite/CameraMixin	Lnet/minecraft/world/level/Level;	level	field_18710
+FIELD	dev/eriksonn/aeronautics/mixin/balloon/LevelChunkMixin	Lnet/minecraft/world/level/Level;	level	field_12858
+FIELD	dev/eriksonn/aeronautics/mixin/custom_situational_music/MinecraftMixin	Lnet/minecraft/client/player/LocalPlayer;	player	field_1724
+FIELD	dev/eriksonn/aeronautics/mixin/custom_situational_music/MinecraftMixin	Lnet/minecraft/client/multiplayer/ClientLevel;	level	field_1687
+FIELD	dev/eriksonn/aeronautics/mixin/levitite/LivingEntityMixin	Z	jumping	field_6282
+METHOD	dev/eriksonn/aeronautics/mixin/levitite/ItemEntityMixin	()Lnet/minecraft/world/item/ItemStack;	getItem	method_6983
+METHOD	dev/eriksonn/aeronautics/mixin/levitite/LivingEntityMixin	()D	getEffectiveGravity	method_61426
+METHOD	dev/eriksonn/aeronautics/mixin/propeller_collision/ContraptionColliderMixin	(Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/entity/Entity;)Lnet/minecraft/world/phys/Vec3;	collide	collide

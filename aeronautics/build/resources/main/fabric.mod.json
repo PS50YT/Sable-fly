@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "aeronautics",
+  "version": "1.3.0",
+  "name": "Create Aeronautics",
+  "description": "Enables all manner of flying contraptions with hot air, propellers, and magic floating rocks. Available standalone or in the optional four-mod Fabric JAR.",
+  "authors": ["Simulated Team"],
+  "license": "Read attached LICENSE.md",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.eriksonn.aeronautics.fabric.AeronauticsFabric"],
+    "client": ["dev.eriksonn.aeronautics.fabric.AeronauticsFabricClient"]
+  },
+  "mixins": ["aeronautics.mixins.json", "aeronautics-fabric.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.3",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "create": ">=6.0.9-5",
+    "sable": ">=2.0.0 <3.0.0",
+    "simulated": "*"
+  }
+}
